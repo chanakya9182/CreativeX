@@ -1,0 +1,425 @@
+
+/* =====================================
+   MAIN PORTFOLIO SECTION
+===================================== */
+
+.portfolio-section {
+  width: 100%;
+  min-height: 650px;
+  padding: 100px 0 120px;
+  background: #080808;
+  color: #F2EFE9;
+  overflow: hidden;
+}
+
+.portfolio-heading {
+  text-align: center;
+  margin-bottom: 85px;
+  padding: 0 20px;
+}
+
+.portfolio-heading p {
+  color: #D66B43;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.portfolio-heading h2 {
+  font-size: clamp(32px, 5vw, 55px);
+  margin-top: 18px;
+  font-weight: 800;
+}
+
+.portfolio-heading h2 span {
+  color: #D66B43;
+}
+
+/* =====================================
+   CONTINUOUS VIDEO MARQUEE
+===================================== */
+
+.video-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 55px 0 110px;
+}
+
+.video-track {
+  display: flex;
+  width: max-content;
+  animation: moveVideos 55s linear infinite;
+  will-change: transform;
+}
+
+.video-marquee:hover .video-track {
+  animation-play-state: paused;
+}
+
+.video-set {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 38px;
+  padding: 0 25px;
+}
+
+/* =====================================
+   VIDEO CARDS
+===================================== */
+
+.arch-card {
+  position: relative;
+  flex: 0 0 230px;
+  width: 230px;
+  height: 360px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #ffffff35;
+  border-radius: 18px;
+  background: #222;
+  cursor: pointer;
+  transition: box-shadow 0.35s ease;
+}
+
+.arch-card video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =====================================
+   SHALLOW ARCH DESIGN
+   Six cards form one gentle curve.
+   Cards have enough space between them.
+===================================== */
+
+.arch-card.card-1 {
+  transform: translateY(22px) rotate(-9deg);
+}
+
+.arch-card.card-2 {
+  transform: translateY(9px) rotate(-5deg);
+}
+
+.arch-card.card-3 {
+  transform: translateY(0) rotate(-2deg);
+}
+
+.arch-card.card-4 {
+  transform: translateY(0) rotate(2deg);
+}
+
+.arch-card.card-5 {
+  transform: translateY(9px) rotate(5deg);
+}
+
+.arch-card.card-6 {
+  transform: translateY(22px) rotate(9deg);
+}
+
+/* HOVER EFFECT */
+
+.arch-card:hover {
+  z-index: 5;
+  box-shadow: 0 15px 40px #D66B4340;
+}
+
+.video-title {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 12px 14px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(transparent, #000000bd);
+}
+
+/* =====================================
+   SEAMLESS RIGHT-TO-LEFT ANIMATION
+===================================== */
+
+@keyframes moveVideos {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* =====================================
+   VIDEO POPUP
+===================================== */
+
+.video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #000000ed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.video-modal video {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 15px;
+  background: black;
+}
+
+.modal-close {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  color: white;
+  background: #252525;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 900px) and (min-width: 601px) {
+  .video-set {
+    gap: 28px;
+  }
+
+  .arch-card {
+    flex: 0 0 190px;
+    width: 190px;
+    height: 310px;
+  }
+
+  .video-marquee {
+    padding: 45px 0 95px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+   Straight cards, same moving effect.
+===================================== */
+
+@media (max-width: 600px) {
+  .portfolio-section {
+    min-height: 520px;
+    padding: 75px 0 85px;
+  }
+
+  .portfolio-heading {
+    margin-bottom: 45px;
+  }
+
+  .portfolio-heading h2 {
+    font-size: 32px;
+    line-height: 1.25;
+  }
+
+  .video-marquee {
+    padding: 25px 0 55px;
+  }
+
+  .video-track {
+    animation-duration: 45s;
+  }
+
+  .video-set {
+    gap: 18px;
+    padding: 0 10px;
+  }
+
+  .arch-card,
+  .arch-card.card-1,
+  .arch-card.card-2,
+  .arch-card.card-3,
+  .arch-card.card-4,
+  .arch-card.card-5,
+  .arch-card.card-6 {
+    flex: 0 0 145px;
+    width: 145px;
+    height: 235px;
+    transform: none;
+    border-radius: 13px;
+  }
+
+  .video-title {
+    font-size: 10px;
+    padding: 20px 8px 10px;
+  }
+
+  .video-modal {
+    padding: 15px;
+  }
+
+  .video-modal video {
+    max-width: 100%;
+    max-height: 75vh;
+  }
+
+  .modal-close {
+    top: 15px;
+    right: 15px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .video-track {
+    animation: none;
+  }
+}
+
+/* =================================
+   CREATIVE X - STRAIGHT VIDEO GALLERY
+================================= */
+
+.video-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 45px 0 85px;
+}
+
+.video-track {
+  display: flex;
+  width: max-content;
+  gap: 0;
+  animation: moveVideos 60s linear infinite;
+  will-change: transform;
+}
+
+.video-set {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 28px;
+  padding: 0 14px;
+}
+
+/* All videos stay straight on every screen */
+.arch-card,
+.arch-card.card-1,
+.arch-card.card-2,
+.arch-card.card-3,
+.arch-card.card-4,
+.arch-card.card-5,
+.arch-card.card-6 {
+  position: relative;
+  flex: 0 0 230px;
+  width: 230px;
+  height: 360px;
+  transform: none !important;
+  margin: 0;
+  flex-shrink: 0;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* Video appearance */
+.arch-card video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Subtle hover effect */
+.arch-card:hover {
+  transform: scale(1.03) !important;
+  z-index: 5;
+  box-shadow: 0 15px 40px #D66B4340;
+}
+
+/* Continuous movement */
+@keyframes moveVideos {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause when hovered */
+.video-marquee:hover .video-track {
+  animation-play-state: paused;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .video-set {
+    gap: 20px;
+  }
+
+  .arch-card,
+  .arch-card.card-1,
+  .arch-card.card-2,
+  .arch-card.card-3,
+  .arch-card.card-4,
+  .arch-card.card-5,
+  .arch-card.card-6 {
+    flex-basis: 185px;
+    width: 185px;
+    height: 300px;
+  }
+
+  .video-track {
+    animation-duration: 55s;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .video-marquee {
+    padding: 25px 0 55px;
+  }
+
+  .video-set {
+    gap: 16px;
+    padding: 0 8px;
+  }
+
+  .arch-card,
+  .arch-card.card-1,
+  .arch-card.card-2,
+  .arch-card.card-3,
+  .arch-card.card-4,
+  .arch-card.card-5,
+  .arch-card.card-6 {
+    flex-basis: 145px;
+    width: 145px;
+    height: 235px;
+    transform: none !important;
+    border-radius: 13px;
+  }
+
+  .video-track {
+    animation-duration: 45s;
+  }
+
+  .arch-card:hover {
+    transform: scale(1.02) !important;
+  }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .video-track {
+    animation: none;
+  }
+}

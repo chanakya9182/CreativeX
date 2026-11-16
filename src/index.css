@@ -1,0 +1,268 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #171717;
+  color: #F2EFE9;
+}
+
+a {
+  text-decoration: none;
+}
+
+.nav-link {
+  color: #aaa;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #D66B43;
+}
+
+.nav-cta {
+  align-items: center;
+  gap: 12px;
+  background: #D66B43;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.nav-cta:hover,
+.primary-btn:hover {
+  background: #f08058;
+  transform: translateY(-3px);
+}
+
+.hero-glow {
+  position: absolute;
+  top: 10%;
+  left: 25%;
+  width: 400px;
+  height: 400px;
+  background: #D66B43;
+  opacity: 0.09;
+  filter: blur(150px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(3.5rem, 7.5vw, 6.5rem);
+  font-weight: 700;
+  line-height: 0.99;
+  letter-spacing: -0.075em;
+}
+
+.hero-heading span {
+  color: #D66B43;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 25px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  color: white;
+  background: #D66B43;
+}
+
+.secondary-btn {
+  color: #F2EFE9;
+  border: 1px solid #555;
+}
+
+.secondary-btn:hover {
+  background: #303030;
+  border-color: #D66B43;
+}
+
+.social-dot {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #555;
+  background: #252525;
+  color: #D66B43;
+  border-radius: 50%;
+}
+
+.visual-glow {
+  position: absolute;
+  inset: 10%;
+  background: #D66B43;
+  opacity: 0.2;
+  filter: blur(90px);
+  border-radius: 50%;
+}
+
+.creative-card {
+  position: relative;
+  z-index: 2;
+  padding: 25px;
+  border-radius: 28px;
+  background: #D66B43;
+  color: #171717;
+  box-shadow: 0 30px 100px #0008;
+  transform: rotate(-2deg);
+}
+
+.visual-art {
+  position: relative;
+  height: 390px;
+  margin-top: 24px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #171717;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.art-circle {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border: 1px solid #D66B43;
+  border-radius: 50%;
+  box-shadow: 0 0 70px #D66B4355;
+}
+
+.art-circle.second {
+  width: 210px;
+  height: 210px;
+  border-color: #F2EFE966;
+}
+
+.art-x {
+  position: relative;
+  z-index: 2;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 230px;
+  font-weight: 700;
+  line-height: 1;
+  color: #D66B43;
+  text-shadow: 0 0 60px #D66B4366;
+}
+
+.art-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #aaa;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+}
+
+.floating-label {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #303030;
+  border: 1px solid #ffffff25;
+  padding: 14px 19px;
+  border-radius: 50px;
+  font-size: 12px;
+  box-shadow: 0 10px 30px #0008;
+}
+
+.label-one {
+  top: 18%;
+  left: -35px;
+}
+
+.label-two {
+  bottom: 16%;
+  right: -35px;
+}
+
+@media (max-width: 768px) {
+  .hero-heading {
+    font-size: clamp(3.4rem, 13vw, 5rem);
+  }
+
+  .visual-art {
+    height: 300px;
+  }
+
+  .art-x {
+    font-size: 180px;
+  }
+
+  .creative-card {
+    padding: 18px;
+  }
+
+  .label-one {
+    left: -5px;
+  }
+
+  .label-two {
+    right: -5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.service-card {
+  background: white;
+  padding: 28px;
+  min-height: 290px;
+  border-radius: 18px;
+  border: 1px solid #e8e4dc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  border-color: #D66B43;
+  box-shadow: 0 20px 45px #17171712;
+}
+
+.service-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: #f8e6dd;
+  color: #D66B43;
+  border-radius: 14px;
+}

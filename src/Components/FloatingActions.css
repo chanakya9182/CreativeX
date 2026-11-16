@@ -1,0 +1,136 @@
+
+.floating-actions {
+  position: fixed;
+  z-index: 1000;
+  right: 28px;
+  bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.floating-action {
+  min-width: 225px;
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 7px 17px 7px 9px;
+  border: 1px solid #ffffff35;
+  border-radius: 50px;
+  background: #080808;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 8px 25px #00000045;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.floating-action:hover {
+  border-color: #ffffff75;
+  box-shadow: 0 8px 30px #00000080;
+}
+
+.floating-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+}
+
+.book-icon {
+  background: #f04b2c;
+  box-shadow: 0 0 18px #f04b2c40;
+}
+
+.whatsapp-icon {
+  background: #25D366;
+  color: white;
+  box-shadow: 0 0 18px #25D36635;
+}
+
+.floating-arrow {
+  margin-left: auto;
+  color: #cccccc;
+}
+
+.instagram-float {
+  position: fixed;
+  right: 30px;
+  bottom: 100px;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 13px 20px;
+  border: 1px solid #ffffff35;
+  border-radius: 40px;
+
+  background: #171717;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.instagram-float:hover {
+  border-color: #D66B43;
+  color: #D66B43;
+  transform: translateY(-4px);
+}
+
+.instagram-float svg {
+  transition: transform 0.3s ease;
+}
+
+.instagram-float:hover svg {
+  transform: scale(1.15);
+}
+
+@media (max-width: 600px) {
+  .instagram-float {
+    right: 15px;
+    bottom: 90px;
+    padding: 11px 15px;
+    font-size: 11px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .floating-actions {
+    right: 12px;
+    bottom: 18px;
+    gap: 10px;
+  }
+
+  .floating-action {
+    min-width: 190px;
+    min-height: 53px;
+    gap: 12px;
+    padding: 5px 13px 5px 7px;
+    font-size: 12px;
+  }
+
+  .floating-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-action {
+    transition: none;
+  }
+}
