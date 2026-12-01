@@ -1,16 +1,96 @@
-# React + Vite
+# CreativeX — Digital Marketing Agency Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CreativeX is a responsive, dark-themed website concept for a digital marketing agency. It presents video production, social content planning, digital marketing services, a work portfolio, and service packages through a branded landing page.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dark visual identity with a charcoal, cream and terracotta-inspired palette.
+- Animated hero section and navigation.
+- Service cards for video shoots, content planning, digital marketing and YouTube marketing.
+- Portfolio section with looping video previews and a video modal.
+- Agency introduction and service-benefit section.
+- Filterable pricing/package cards for individual shoots and ongoing business content.
+- Contact and footer sections.
 
-## React Compiler
+## Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- JavaScript (ES modules)
+- Tailwind CSS 4 with the Vite plugin
+- Motion for React animations
+- React Router DOM
+- Lucide React icons
+- Axios
 
-## Expanding the ESLint configuration
+## Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (current LTS recommended)
+- npm
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/chanakya9182/CreativeX.git
+cd CreativeX
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL printed by Vite in your terminal.
+
+### 4. Create a production build
+
+```bash
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Project Structure
+
+```text
+src/
+├── Components/
+│   ├── Hero.jsx
+│   ├── Portfolio.jsx
+│   ├── Packages.jsx
+│   ├── WhyCreativeX.jsx
+│   ├── FloatingActions.jsx
+│   └── Footer.jsx
+├── App.jsx
+├── App.css
+└── main.jsx
+public/
+└── videos/          # Portfolio video assets
+```
+
+## Notes
+
+- The portfolio component expects its video assets under `public/videos/`.
+- Contact information, social links, and package details are example content for this agency website and should be reviewed before using the site for a real business.
+- No live deployment URL is listed here; add one after confirming the published site is available.
+
+## Author
+
+**Chanakya Srinivas**
+
+- GitHub: [@chanakya9182](https://github.com/chanakya9182)
+- LinkedIn: [chanakya9182](https://www.linkedin.com/in/chanakya9182)
+
